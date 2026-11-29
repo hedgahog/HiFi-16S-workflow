@@ -1,7 +1,7 @@
 # Nextflow run files
 /work/
 /results/
-/fire_soil_data/
+/results_firesoil/
 /.nextflow/
 .nextflow.log*
 report*.html
