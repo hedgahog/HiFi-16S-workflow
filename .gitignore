@@ -1,6 +1,7 @@
 # Nextflow run files
 /work/
 /results/
+/fire_soil_data/
 /.nextflow/
 .nextflow.log*
 report*.html
@@ -20,3 +21,4 @@ dag*.dot
 # Data
 /test_data/
 /fire_soil_data/
+
