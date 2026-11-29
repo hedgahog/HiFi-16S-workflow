@@ -19,3 +19,4 @@ dag*.dot
 
 # Data
 /test_data/
+/fire_soil_data/
