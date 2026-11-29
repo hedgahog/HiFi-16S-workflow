@@ -16,3 +16,6 @@ dag*.dot
 *.fastq.gz
 *.fq.gz
 *.bam
+
+# Data
+/test_data/
